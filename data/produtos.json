@@ -1,0 +1,248 @@
+[
+ {
+  "id": "conj-casal-cinza-d28",
+  "tipo": "conjunto",
+  "tamanho": "casal",
+  "cor": "cinza",
+  "colchao": "d28",
+  "tags": [
+   "mais-vendido"
+  ]
+ },
+ {
+  "id": "conj-casal-preto-d33",
+  "tipo": "conjunto",
+  "tamanho": "casal",
+  "cor": "preto",
+  "colchao": "d33",
+  "tags": [
+   "mais-vendido"
+  ]
+ },
+ {
+  "id": "conj-casal-bege-d28",
+  "tipo": "conjunto",
+  "tamanho": "casal",
+  "cor": "bege",
+  "colchao": "d28",
+  "tags": [
+   "lancamento"
+  ]
+ },
+ {
+  "id": "conj-casal-marrom-d28",
+  "tipo": "conjunto",
+  "tamanho": "casal",
+  "cor": "marrom",
+  "colchao": "d28",
+  "tags": [
+   "lancamento"
+  ]
+ },
+ {
+  "id": "conj-solteiro-cinza-d28",
+  "tipo": "conjunto",
+  "tamanho": "solteiro",
+  "cor": "cinza",
+  "colchao": "d28",
+  "tags": [
+   "mais-vendido"
+  ]
+ },
+ {
+  "id": "conj-viuva-bege-d28",
+  "tipo": "conjunto",
+  "tamanho": "viuva",
+  "cor": "bege",
+  "colchao": "d28"
+ },
+ {
+  "id": "conj-queen-preto-d33",
+  "tipo": "conjunto",
+  "tamanho": "queen",
+  "cor": "preto",
+  "colchao": "d33",
+  "tags": [
+   "lancamento"
+  ]
+ },
+ {
+  "id": "conj-king-cinza-d33",
+  "tipo": "conjunto",
+  "tamanho": "king",
+  "cor": "cinza",
+  "colchao": "d33"
+ },
+ {
+  "id": "conjbau-casal-cinza-d33",
+  "tipo": "conjunto-bau",
+  "tamanho": "casal",
+  "cor": "cinza",
+  "colchao": "d33",
+  "tags": [
+   "mais-vendido"
+  ],
+  "interior": "suede"
+ },
+ {
+  "id": "conjbau-casal-bege-d28",
+  "tipo": "conjunto-bau",
+  "tamanho": "casal",
+  "cor": "bege",
+  "colchao": "d28",
+  "tags": [
+   "lancamento"
+  ]
+ },
+ {
+  "id": "conjbau-queen-marrom-d28",
+  "tipo": "conjunto-bau",
+  "tamanho": "queen",
+  "cor": "marrom",
+  "colchao": "d28",
+  "blindada": true,
+  "interior": "suede"
+ },
+ {
+  "id": "baubase-casal-cinza",
+  "tipo": "base-bau",
+  "tamanho": "casal",
+  "cor": "cinza",
+  "tags": [
+   "mais-vendido"
+  ],
+  "interior": "suede"
+ },
+ {
+  "id": "baubase-casal-bege",
+  "tipo": "base-bau",
+  "tamanho": "casal",
+  "cor": "bege"
+ },
+ {
+  "id": "baubase-solteiro-preto",
+  "tipo": "base-bau",
+  "tamanho": "solteiro",
+  "cor": "preto",
+  "tags": [
+   "lancamento"
+  ]
+ },
+ {
+  "id": "baubase-queen-marrom",
+  "tipo": "base-bau",
+  "tamanho": "queen",
+  "cor": "marrom",
+  "blindada": true
+ },
+ {
+  "id": "baubase-king-preto",
+  "tipo": "base-bau",
+  "tamanho": "king",
+  "cor": "preto"
+ },
+ {
+  "id": "base-casal-preto",
+  "tipo": "base",
+  "tamanho": "casal",
+  "cor": "preto"
+ },
+ {
+  "id": "base-casal-cinza",
+  "tipo": "base",
+  "tamanho": "casal",
+  "cor": "cinza"
+ },
+ {
+  "id": "base-solteiro-cinza",
+  "tipo": "base",
+  "tamanho": "solteiro",
+  "cor": "cinza"
+ },
+ {
+  "id": "base-queen-cinza",
+  "tipo": "base",
+  "tamanho": "queen",
+  "cor": "cinza"
+ },
+ {
+  "id": "base-king-bege",
+  "tipo": "base",
+  "tamanho": "king",
+  "cor": "bege",
+  "blindada": true
+ },
+ {
+  "id": "col-casal-d28",
+  "tipo": "colchao",
+  "tamanho": "casal",
+  "colchao": "d28",
+  "tags": [
+   "mais-vendido"
+  ]
+ },
+ {
+  "id": "col-casal-d33",
+  "tipo": "colchao",
+  "tamanho": "casal",
+  "colchao": "d33"
+ },
+ {
+  "id": "col-solteiro-d28",
+  "tipo": "colchao",
+  "tamanho": "solteiro",
+  "colchao": "d28",
+  "tags": [
+   "lancamento"
+  ]
+ },
+ {
+  "id": "col-queen-d33",
+  "tipo": "colchao",
+  "tamanho": "queen",
+  "colchao": "d33"
+ },
+ {
+  "id": "col-king-d28",
+  "tipo": "colchao",
+  "tamanho": "king",
+  "colchao": "d28"
+ },
+ {
+  "id": "conjugada-solteiro-cinza",
+  "tipo": "conjugada",
+  "tamanho": "solteiro",
+  "cor": "cinza",
+  "colchao": "d28",
+  "tags": [
+   "mais-vendido"
+  ]
+ },
+ {
+  "id": "conjugada-solteiro-aux",
+  "tipo": "conjugada",
+  "tamanho": "solteiro",
+  "cor": "preto",
+  "colchao": "d28",
+  "tags": [
+   "lancamento"
+  ],
+  "auxiliar": "sim"
+ },
+ {
+  "id": "conjugada-casal-preto",
+  "tipo": "conjugada",
+  "tamanho": "casal",
+  "cor": "preto",
+  "colchao": "d28"
+ },
+ {
+  "id": "espelho-molduras",
+  "tipo": "espelho",
+  "tags": [
+   "mais-vendido",
+   "lancamento"
+  ],
+  "nome": "Espelhos - Molduras"
+ }
+]

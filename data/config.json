@@ -1,0 +1,25 @@
+{
+ "observacao": "Preparado para integração futura. PROTÓTIPO: carrinho liberado sem login (carrinho.exigirLogin = false). Quando o servidor existir, troque para true e autenticacao.modo para 'api'. Enquanto apiBaseUrl estiver vazio, login é só demonstração neste navegador.",
+ "apiBaseUrl": "",
+ "autenticacao": {
+  "modo": "demo",
+  "endpoints": {
+   "login": "/auth/login",
+   "registro": "/auth/register",
+   "sair": "/auth/logout",
+   "perfil": "/me"
+  }
+ },
+ "carrinho": {
+  "persistencia": "local",
+  "endpoint": "/cart",
+  "exigirLogin": false,
+  "paginaLogin": "entrar.html"
+ },
+ "pagamento": {
+  "ativo": false,
+  "gateway": null,
+  "endpoint": "/checkout",
+  "mensagemIndisponivel": "O pagamento online ainda não está disponível. Em breve você poderá finalizar sua compra direto pelo site."
+ }
+}

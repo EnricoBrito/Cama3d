@@ -1,0 +1,388 @@
+{
+ "observacao": "Assistente com respostas automáticas (sem inteligência artificial e sem servidor). Edite perguntas, palavras-chave e respostas aqui. Marcadores: {{pix}} {{parcelas}} {{entrega}} {{telefone}} {{menor:conjuntos}} (menor preço da categoria) {{tamanhos}}. Não inventamos política da loja: onde depende dela, a resposta aponta para as páginas oficiais e o WhatsApp.",
+ "nome": "Assistente Acolchões",
+ "status": "Respostas automáticas",
+ "boasVindas": "Olá! Eu sou o assistente da Acolchões. Posso ajudar com tamanhos, colchões, baú, entrega e pagamento. Escolha uma pergunta ou escreva o que procura.",
+ "aviso": "Respostas automáticas. Para falar com uma pessoa, use o WhatsApp.",
+ "chamada": "Posso ajudar?",
+ "placeholder": "Digite sua dúvida…",
+ "perguntasProntas": [
+  "Qual colchão é ideal para o meu peso?",
+  "Qual a diferença entre D28 e D33?",
+  "O que é cama blindada?",
+  "Como funciona o baú?",
+  "Casal, queen ou king?",
+  "A entrega é grátis?",
+  "Quais as formas de pagamento?",
+  "O que é cama conjugada?",
+  "Como montar minha cama?",
+  "Falar com atendente"
+ ],
+ "intencoes": [
+  {
+   "id": "saudacao",
+   "palavras": [
+    "oi",
+    "ola",
+    "bom dia",
+    "boa tarde",
+    "boa noite",
+    "e ai"
+   ],
+   "resposta": "Olá! Como posso ajudar? Escolha uma pergunta abaixo ou escreva o que você procura, por exemplo “cama baú casal”."
+  },
+  {
+   "id": "peso",
+   "palavras": [
+    "peso",
+    "kg",
+    "quilo",
+    "quilos",
+    "densidade ideal",
+    "colchao ideal",
+    "qual colchao"
+   ],
+   "resposta": "O colchão é indicado pelo peso de cada pessoa: o D28 serve até 70 kg e o D33 de 71 a 100 kg. Acima de 100 kg, falamos sobre densidades maiores sob consulta. Me diga o seu peso (por exemplo: 82 kg) que eu recomendo.",
+   "acoes": [
+    {
+     "rotulo": "Ver colchões",
+     "href": "#/c/colchoes"
+    }
+   ]
+  },
+  {
+   "id": "densidade",
+   "palavras": [
+    "d28",
+    "d33",
+    "diferenca",
+    "macio",
+    "firme",
+    "densidade"
+   ],
+   "resposta": "D28 é um colchão mais macio, indicado até 70 kg por pessoa. D33 é mais firme, com mais suporte e durabilidade, indicado de 71 a 100 kg por pessoa. Pessoas mais altas costumam preferir o D33.",
+   "acoes": [
+    {
+     "rotulo": "Ver colchões",
+     "href": "#/c/colchoes"
+    }
+   ]
+  },
+  {
+   "id": "blindada",
+   "palavras": [
+    "blindada",
+    "blindado",
+    "blindagem",
+    "eucalipto",
+    "reforcada"
+   ],
+   "resposta": "Na cama blindada o box é revestido por inteiro com chapa de madeira de eucalipto (4 mm). Isso protege a estrutura e o tecido contra deterioração e o box suporta até 150 kg.",
+   "acoes": [
+    {
+     "rotulo": "Ver camas baú",
+     "href": "#/c/cama-box-bau"
+    },
+    {
+     "rotulo": "Montar com blindagem",
+     "href": "#/monte"
+    }
+   ]
+  },
+  {
+   "id": "bau",
+   "palavras": [
+    "bau",
+    "pistao",
+    "guardar",
+    "porta objetos",
+    "compartimento"
+   ],
+   "resposta": "O baú abre com pistão a gás e tem 2 puxadores. Na página do produto, toque na cama em 3D para abrir e ver o espaço por dentro. O forro interno pode ser TNT ou suede.",
+   "acoes": [
+    {
+     "rotulo": "Ver camas baú",
+     "href": "#/c/cama-box-bau"
+    }
+   ]
+  },
+  {
+   "id": "interior",
+   "palavras": [
+    "tnt",
+    "forro",
+    "interior",
+    "por dentro"
+   ],
+   "resposta": "O forro interno do baú pode ser TNT (simples e resistente) ou suede (o mesmo acabamento de fora, mais nobre). Você escolhe na etapa “Interior do baú” do Monte sua cama.",
+   "acoes": [
+    {
+     "rotulo": "Montar minha cama",
+     "href": "#/monte"
+    }
+   ]
+  },
+  {
+   "id": "tamanhos",
+   "palavras": [
+    "tamanho",
+    "tamanhos",
+    "medida",
+    "medidas",
+    "largura"
+   ],
+   "resposta": "Trabalhamos com {{tamanhos}}. Confira sempre se a cama passa por portas, escadas e elevadores.",
+   "acoes": [
+    {
+     "rotulo": "Montar minha cama",
+     "href": "#/monte"
+    }
+   ]
+  },
+  {
+   "id": "casalqueen",
+   "palavras": [
+    "queen",
+    "king",
+    "casal",
+    "bipartida",
+    "inteirica",
+    "qual tamanho",
+    "quantas pessoas",
+    "pessoas"
+   ],
+   "resposta": "Casal (138 × 188 cm) é uma peça inteiriça. Queen (158 × 198 cm) e King (193 × 203 cm) são bipartidas: duas bases que se encaixam, mais fáceis de passar por portas e escadas. Queen e King dão mais espaço para duas pessoas.",
+   "acoes": [
+    {
+     "rotulo": "Ver pelo tamanho Casal",
+     "href": "#/t/casal"
+    },
+    {
+     "rotulo": "Queen",
+     "href": "#/t/queen"
+    },
+    {
+     "rotulo": "King",
+     "href": "#/t/king"
+    }
+   ]
+  },
+  {
+   "id": "entrega",
+   "palavras": [
+    "entrega",
+    "entregam",
+    "frete",
+    "prazo",
+    "receber",
+    "retirar",
+    "retirada"
+   ],
+   "resposta": "{{entrega}} O prazo e a região atendida são confirmados com o nosso atendimento.",
+   "acoes": [
+    {
+     "rotulo": "Confirmar prazo no WhatsApp",
+     "zap": "suporte"
+    }
+   ]
+  },
+  {
+   "id": "pagamento",
+   "palavras": [
+    "pagamento",
+    "pagar",
+    "pix",
+    "cartao",
+    "parcela",
+    "parcelar",
+    "parcelas",
+    "boleto",
+    "desconto a vista",
+    "formas de pagamento"
+   ],
+   "resposta": "No Pix você ganha {{pix}}% de desconto. No cartão, parcelamos em até {{parcelas}}x sem juros. O pagamento online pelo site está sendo preparado; por enquanto, o atendimento conclui o pedido com você.",
+   "acoes": [
+    {
+     "rotulo": "Falar com o atendimento",
+     "zap": "suporte"
+    }
+   ]
+  },
+  {
+   "id": "conjugada",
+   "palavras": [
+    "conjugada",
+    "conjugado",
+    "bicama",
+    "auxiliar",
+    "unibox"
+   ],
+   "resposta": "Cama conjugada é colchão e base unidos em uma peça só. Temos nos tamanhos solteiro e casal, e no solteiro também com cama auxiliar embutida (bicama), que puxa para receber visitas.",
+   "acoes": [
+    {
+     "rotulo": "Ver camas conjugadas",
+     "href": "#/c/conjugadas"
+    }
+   ]
+  },
+  {
+   "id": "conjunto",
+   "palavras": [
+    "conjunto",
+    "cama com colchao",
+    "cama e colchao",
+    "kit"
+   ],
+   "resposta": "O conjunto box é a cama (base) mais o colchão, com ou sem baú. Costuma sair mais em conta do que comprar separado. A partir de {{menor:conjuntos}}.",
+   "acoes": [
+    {
+     "rotulo": "Ver conjuntos box",
+     "href": "#/c/conjuntos"
+    }
+   ]
+  },
+  {
+   "id": "montar",
+   "palavras": [
+    "montar",
+    "monte",
+    "personalizar",
+    "configurar",
+    "escolher",
+    "customizar"
+   ],
+   "resposta": "No “Monte sua cama” você escolhe primeiro o tamanho, depois o modelo e as opções (cor, interior do baú, estrutura e colchão). O preço e o 3D mudam a cada escolha.",
+   "acoes": [
+    {
+     "rotulo": "Montar minha cama",
+     "href": "#/monte"
+    }
+   ]
+  },
+  {
+   "id": "garantia",
+   "palavras": [
+    "garantia",
+    "defeito",
+    "troca",
+    "trocar",
+    "devolucao",
+    "devolver",
+    "arrependimento",
+    "reclamacao"
+   ],
+   "resposta": "As regras de garantia, troca e devolução estão nas políticas da loja (links abaixo). Pelo Código de Defesa do Consumidor, compras feitas pela internet têm direito de arrependimento em até 7 dias após o recebimento.",
+   "acoes": [
+    {
+     "rotulo": "Política de garantia",
+     "politica": 0
+    },
+    {
+     "rotulo": "Troca e devolução",
+     "politica": 1
+    }
+   ]
+  },
+  {
+   "id": "comprar",
+   "palavras": [
+    "comprar",
+    "compra",
+    "finalizar",
+    "carrinho",
+    "pedido",
+    "como compro"
+   ],
+   "resposta": "Escolha o produto, veja o preço e adicione ao carrinho. O pagamento online pelo site está sendo preparado; por enquanto, o atendimento conclui o pedido com você.",
+   "acoes": [
+    {
+     "rotulo": "Falar com o atendimento",
+     "zap": "suporte"
+    }
+   ]
+  },
+  {
+   "id": "preco",
+   "palavras": [
+    "preco",
+    "precos",
+    "valor",
+    "quanto custa",
+    "quanto",
+    "barato",
+    "promocao",
+    "promocoes",
+    "oferta"
+   ],
+   "resposta": "Conjuntos box a partir de {{menor:conjuntos}}, camas baú a partir de {{menor:cama-box-bau}} e colchões a partir de {{menor:colchoes}}. Confira as ofertas em Promoções.",
+   "acoes": [
+    {
+     "rotulo": "Ver promoções",
+     "href": "#/c/promocoes"
+    }
+   ]
+  },
+  {
+   "id": "espelho",
+   "palavras": [
+    "espelho",
+    "espelhos",
+    "moldura"
+   ],
+   "resposta": "Temos espelhos com moldura. Eles não têm tamanho de cama: é só escolher e adicionar ao carrinho.",
+   "acoes": [
+    {
+     "rotulo": "Ver espelhos",
+     "href": "#/c/espelhos"
+    }
+   ]
+  },
+  {
+   "id": "fabrica",
+   "palavras": [
+    "fabrica",
+    "fabricam",
+    "fabricante",
+    "onde fica",
+    "endereco",
+    "loja fisica",
+    "desde quando"
+   ],
+   "resposta": "Somos uma fábrica de camas box e colchões em São Paulo, desde 2012. Retirada na fábrica também está disponível. Peça o endereço pelo WhatsApp.",
+   "acoes": [
+    {
+     "rotulo": "Pedir endereço",
+     "zap": "contato"
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "palavras": [
+    "atendente",
+    "humano",
+    "pessoa",
+    "whatsapp",
+    "zap",
+    "telefone",
+    "falar",
+    "contato",
+    "suporte"
+   ],
+   "resposta": "Claro! Nosso atendimento responde pelo WhatsApp {{telefone}}.",
+   "acoes": [
+    {
+     "rotulo": "Abrir WhatsApp",
+     "zap": "contato"
+    }
+   ]
+  }
+ ],
+ "padrao": "Não tenho certeza se entendi. Posso ajudar com tamanhos, colchão pelo peso, baú, blindada, conjugada, entrega e pagamento. Se preferir, fale com uma pessoa pelo WhatsApp.",
+ "padraoAcoes": [
+  {
+   "rotulo": "Falar no WhatsApp",
+   "zap": "contato"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "colchoes",
+  "nome": "Colchões",
+  "tipos": [
+   "colchao"
+  ],
+  "imagem": "colchao",
+  "descricao": "Colchões de espuma D28 e D33 em vários tamanhos."
+ },
+ {
+  "id": "conjuntos",
+  "nome": "Conjuntos box",
+  "tipos": [
+   "conjunto",
+   "conjunto-bau"
+  ],
+  "imagem": "bau-cinza",
+  "descricao": "Cama box + colchão, com ou sem baú."
+ },
+ {
+  "id": "cama-box-bau",
+  "nome": "Cama box baú",
+  "tipos": [
+   "base-bau"
+  ],
+  "imagem": "bau-bege",
+  "descricao": "Bases com baú e pistão a gás."
+ },
+ {
+  "id": "bases",
+  "nome": "Bases para cama",
+  "tipos": [
+   "base"
+  ],
+  "imagem": "bau-preto",
+  "descricao": "Somente a base box, sem colchão."
+ },
+ {
+  "id": "conjugadas",
+  "nome": "Camas conjugadas",
+  "tipos": [
+   "conjugada"
+  ],
+  "imagem": "bau-marrom",
+  "descricao": "Colchão e base unidos em uma peça só. Em solteiro, com cama auxiliar opcional."
+ },
+ {
+  "id": "espelhos",
+  "nome": "Espelhos",
+  "tipos": [
+   "espelho"
+  ],
+  "imagem": "espelho",
+  "descricao": "Espelhos com moldura."
+ }
+]

@@ -1,0 +1,60 @@
+{
+ "nome": "A COLCHOES",
+ "marca": "Acolchões",
+ "razaoSocial": "A COLCHOES LTDA",
+ "cnpj": "34.582.174/0001-21",
+ "ano": 2026,
+ "contato": {
+  "whatsapp": "5511984285685",
+  "telefone": "(11) 98428-5685",
+  "email": "acolchoeszn@gmail.com",
+  "instagram": "https://instagram.com/acolchoesfabricaa"
+ },
+ "mensagens": {
+  "contato": "Olá! Vim pelo site e gostaria de tirar uma dúvida sobre os produtos.",
+  "suporte": "Olá! Preciso de suporte com o site ou com o meu pedido.",
+  "produto": "Olá! Vim pelo site e tenho uma dúvida sobre este produto: {produto}"
+ },
+ "entrega": {
+  "gratis": true,
+  "titulo": "Entrega grátis",
+  "detalhe": "Consulte a região atendida. Retirada na fábrica também disponível."
+ },
+ "pagamento": {
+  "pixDesconto": 0.03,
+  "parcelasSemJuros": 3
+ },
+ "beneficios": [
+  {
+   "icone": "entrega",
+   "titulo": "Entrega grátis"
+  },
+  {
+   "icone": "pix",
+   "titulo": "3% off no Pix"
+  },
+  {
+   "icone": "cartao",
+   "titulo": "3x sem juros"
+  },
+  {
+   "icone": "fabrica",
+   "titulo": "Direto da fábrica"
+  }
+ ],
+ "politicas": [
+  {
+   "nome": "Garantia",
+   "url": "https://www.acolchoes.com.br/pagina/politica-de-garantia.html"
+  },
+  {
+   "nome": "Troca e devolução",
+   "url": "https://www.acolchoes.com.br/pagina/politica-de-troca-e-devolucao.html"
+  }
+ ],
+ "desenvolvidoPor": {
+  "nome": "EGM",
+  "url": "https://egm.tech.br"
+ },
+ "slogan": "Camas e colchões de fábrica"
+}

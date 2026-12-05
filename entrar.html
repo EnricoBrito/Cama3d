@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrar ou criar conta | Acolchões</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15803d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/entrar.css">
+</head>
+<body class="pg-entrar">
+<main class="ent">
+  <aside class="ent-marca">
+    <a class="ent-voltar" href="index.html">← Voltar para a loja</a>
+    <a class="logo" href="index.html" id="logoEnt"></a>
+    <div class="ent-txt">
+      <h1>Sua cama nova, sem complicação.</h1>
+      <p>Crie sua conta para acompanhar seus pedidos e guardar o que você escolheu.</p>
+      <ul id="beneficios" class="ent-lista"></ul>
+    </div>
+    <div class="ent-foto" id="foto" aria-hidden="true"></div>
+  </aside>
+
+  <section class="ent-lado">
+    <div class="ent-card" id="cartao">
+      <div id="jaLogado" hidden>
+        <h2>Você já está conectado</h2>
+        <p class="ent-sub" id="jaLogadoTxt"></p>
+        <a class="btn grande" id="irLoja" href="index.html">Continuar comprando</a>
+        <button class="btn ghost grande" id="btnSair" type="button">Sair da conta</button>
+      </div>
+
+      <div id="areaForm">
+        <p class="ent-msg" id="msg" hidden></p>
+        <div class="seg" role="tablist" aria-label="Escolha uma opção">
+          <button role="tab" id="tabEntrar" aria-selected="true" aria-controls="formEntrar">Entrar</button>
+          <button role="tab" id="tabCriar" aria-selected="false" aria-controls="formCriar">Criar conta</button>
+        </div>
+        <p class="aviso-demo" id="avisoDemo" hidden><b>Modo demonstração.</b> A conta fica salva só neste navegador e a senha não é salva nem verificada. O login seguro depende de um servidor, que será conectado depois.</p>
+
+        <form id="formEntrar" novalidate>
+          <h2>Que bom te ver de volta</h2>
+          <p class="ent-sub">Entre com o seu e-mail.</p>
+          <div class="campo"><label for="eEmail">E-mail</label><input id="eEmail" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required><span class="err" id="eEmailE" role="alert"></span></div>
+          <div class="campo"><label for="eSenha">Senha</label><div class="senha"><input id="eSenha" name="senha" type="password" autocomplete="current-password" placeholder="Sua senha" required><button type="button" class="olho" data-olho="eSenha" aria-label="Mostrar senha">Mostrar</button></div><span class="err" id="eSenhaE" role="alert"></span></div>
+          <button type="button" class="link" id="esqueci">Esqueci minha senha</button>
+          <p class="err geral" id="eGeral" role="alert"></p>
+          <button class="btn grande" type="submit">Entrar</button>
+          <p class="troca">Ainda não tem conta? <button type="button" class="link" data-ir="criar">Criar conta</button></p>
+        </form>
+
+        <form id="formCriar" novalidate hidden>
+          <h2>Crie sua conta</h2>
+          <p class="ent-sub">Leva menos de um minuto.</p>
+          <div class="campo"><label for="cNome">Nome completo</label><input id="cNome" name="nome" autocomplete="name" placeholder="Maria da Silva" required><span class="err" id="cNomeE" role="alert"></span></div>
+          <div class="campo"><label for="cEmail">E-mail</label><input id="cEmail" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required><span class="err" id="cEmailE" role="alert"></span></div>
+          <div class="campo"><label for="cTel">WhatsApp</label><input id="cTel" name="telefone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="(11) 90000-0000" required><span class="err" id="cTelE" role="alert"></span></div>
+          <div class="duas">
+            <div class="campo"><label for="cSenha">Senha</label><div class="senha"><input id="cSenha" name="senha" type="password" autocomplete="new-password" placeholder="Mínimo 6 caracteres" required><button type="button" class="olho" data-olho="cSenha" aria-label="Mostrar senha">Mostrar</button></div><span class="err" id="cSenhaE" role="alert"></span></div>
+            <div class="campo"><label for="cSenha2">Repita a senha</label><input id="cSenha2" name="senha2" type="password" autocomplete="new-password" required><span class="err" id="cSenha2E" role="alert"></span></div>
+          </div>
+          <p class="err geral" id="cGeral" role="alert"></p>
+          <button class="btn grande" type="submit">Criar minha conta</button>
+          <p class="troca">Já tem conta? <button type="button" class="link" data-ir="entrar">Entrar</button></p>
+        </form>
+      </div>
+    </div>
+    <p class="ent-rodape" id="rodape"></p>
+  </section>
+</main>
+<script type="module" src="js/entrar.js"></script>
+<noscript>Este site precisa de JavaScript para funcionar.</noscript>
+</body>
+</html>

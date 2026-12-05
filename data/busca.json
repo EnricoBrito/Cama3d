@@ -1,0 +1,145 @@
+{
+ "observacao": "Vocabulário da barra de pesquisa. 'sinonimos': palavra do cliente -> termo oficial. 'populares': sugestões quando a barra está vazia.",
+ "sinonimos": {
+  "bau": [
+   "baú",
+   "bau",
+   "bauzinho",
+   "guarda",
+   "guardar",
+   "porta objetos"
+  ],
+  "conjunto": [
+   "conjunto",
+   "kit",
+   "combo",
+   "cama com colchao",
+   "cama e colchao",
+   "cama + colchao"
+  ],
+  "base": [
+   "base",
+   "somente base",
+   "so a base",
+   "box"
+  ],
+  "colchao": [
+   "colchao",
+   "colchão",
+   "espuma",
+   "colchoes"
+  ],
+  "conjugada": [
+   "conjugada",
+   "conjugado",
+   "bicama",
+   "bi cama",
+   "auxiliar",
+   "unibox"
+  ],
+  "espelho": [
+   "espelho",
+   "espelhos",
+   "moldura",
+   "molduras"
+  ],
+  "solteiro": [
+   "solteiro",
+   "1 pessoa",
+   "uma pessoa",
+   "individual"
+  ],
+  "solteirao": [
+   "solteirao",
+   "solteirão",
+   "solteiro grande"
+  ],
+  "viuva": [
+   "viuva",
+   "viúva"
+  ],
+  "casal": [
+   "casal",
+   "2 pessoas",
+   "duas pessoas",
+   "dupla"
+  ],
+  "queen": [
+   "queen",
+   "queen size",
+   "queensize"
+  ],
+  "king": [
+   "king",
+   "king size",
+   "kingsize"
+  ],
+  "d28": [
+   "d28",
+   "macio",
+   "macia",
+   "leve"
+  ],
+  "d33": [
+   "d33",
+   "firme",
+   "ortopedico",
+   "ortopédico",
+   "pesado"
+  ],
+  "blindada": [
+   "blindada",
+   "blindado",
+   "blindagem",
+   "reforcada",
+   "reforçada",
+   "eucalipto"
+  ],
+  "suede": [
+   "suede",
+   "camurca",
+   "camurça",
+   "veludo"
+  ],
+  "tnt": [
+   "tnt"
+  ],
+  "cinza": [
+   "cinza",
+   "grafite"
+  ],
+  "preto": [
+   "preto",
+   "preta",
+   "black"
+  ],
+  "marrom": [
+   "marrom",
+   "chocolate",
+   "cafe",
+   "café"
+  ],
+  "bege": [
+   "bege",
+   "creme",
+   "areia"
+  ],
+  "branco": [
+   "branco",
+   "branca",
+   "sintetico",
+   "sintético",
+   "courino",
+   "corino"
+  ]
+ },
+ "populares": [
+  "Cama box baú casal",
+  "Conjunto queen",
+  "Colchão D33",
+  "Cama conjugada solteiro",
+  "Base box king",
+  "Espelho"
+ ],
+ "atalhosTamanho": true
+}

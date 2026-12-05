@@ -1,0 +1,32 @@
+{
+ "observacao": "Realidade aumentada (AR). Android: WebXR com detecção de piso (Chrome + ARCore). iPhone: AR Quick Look (arquivo USDZ gerado no navegador). Precisa de HTTPS no celular. 'modelosHospedados' é opcional: se você hospedar arquivos .glb (Android) e .usdz (iPhone) prontos, eles são usados no lugar dos gerados automaticamente. Chave = id do produto.",
+ "ativo": true,
+ "webxr": true,
+ "modelosHospedados": {},
+ "exportador": {
+  "base": "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/jsm/"
+ },
+ "qr": {
+  "servico": "https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=8&data={url}"
+ },
+ "textos": {
+  "botao": "Ver no meu ambiente (AR)",
+  "preparando": "Preparando o modelo em tamanho real…",
+  "abrirIos": "Abrir em AR",
+  "iosAjuda": "Toque em “Abrir em AR”. A cama aparece no chão do seu quarto em tamanho real; você pode girar e mover com os dedos.",
+  "procurando": "Aponte a câmera para o chão e mova o celular devagar",
+  "pronto": "Toque em “Colocar aqui” para posicionar a cama",
+  "mesa": "Isso parece uma mesa ou parede. Aponte para o chão.",
+  "colocado": "Arraste para girar · use “Mover” para reposicionar",
+  "mover": "Mova o celular: a cama acompanha o chão. Toque em “Fixar”",
+  "escala": "Tamanho real: {largura} × {comprimento} cm",
+  "semSuporteTitulo": "Veja a cama no seu quarto",
+  "semSuporteDesktop": "A realidade aumentada usa a câmera do celular. Abra esta página no seu celular: Android com Chrome ou iPhone com Safari.",
+  "semSuporteAndroid": "Este navegador não permite AR. Abra esta página no Chrome do Android (com “Google Play Services para RA”) para ver a cama no seu quarto.",
+  "semHttps": "Para usar o AR no celular, o site precisa estar em HTTPS (endereço seguro). Veja o README para publicar ou testar.",
+  "enderecoLocal": "Este endereço só abre neste computador. Para ver no celular, use o endereço público (HTTPS) do site.",
+  "copiar": "Copiar link",
+  "copiado": "Link copiado!",
+  "erro": "Não foi possível abrir o AR agora. Tente de novo ou use o Chrome (Android) / Safari (iPhone)."
+ }
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "promo-conjuntos",
+  "nome": "Promoção Conjuntos Box",
+  "percentual": 8,
+  "ativa": true,
+  "exemplo": true,
+  "aplicaEm": {
+   "tipos": [
+    "conjunto",
+    "conjunto-bau"
+   ]
+  }
+ },
+ {
+  "id": "promo-colchao-casal",
+  "nome": "Promoção Colchão Casal",
+  "percentual": 10,
+  "ativa": true,
+  "exemplo": true,
+  "aplicaEm": {
+   "tipos": [
+    "colchao"
+   ],
+   "tamanhos": [
+    "casal"
+   ]
+  }
+ }
+]

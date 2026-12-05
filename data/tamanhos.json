@@ -1,0 +1,50 @@
+[
+ {
+  "id": "solteiro",
+  "nome": "Solteiro",
+  "largura": 88,
+  "comprimento": 188,
+  "fator": 0.65,
+  "bipartida": false
+ },
+ {
+  "id": "solteirao",
+  "nome": "Solteirão",
+  "largura": 96,
+  "comprimento": 203,
+  "fator": 0.75,
+  "bipartida": false
+ },
+ {
+  "id": "viuva",
+  "nome": "Viúva",
+  "largura": 128,
+  "comprimento": 188,
+  "fator": 0.88,
+  "bipartida": false
+ },
+ {
+  "id": "casal",
+  "nome": "Casal",
+  "largura": 138,
+  "comprimento": 188,
+  "fator": 1.0,
+  "bipartida": false
+ },
+ {
+  "id": "queen",
+  "nome": "Queen",
+  "largura": 158,
+  "comprimento": 198,
+  "fator": 1.15,
+  "bipartida": true
+ },
+ {
+  "id": "king",
+  "nome": "King",
+  "largura": 193,
+  "comprimento": 203,
+  "fator": 1.35,
+  "bipartida": true
+ }
+]

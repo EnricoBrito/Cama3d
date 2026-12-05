@@ -1,0 +1,36 @@
+/* entrar.css — visual da página de login/cadastro (usa as variáveis de style.css) */
+.pg-entrar{background:var(--bg)}
+.ent{display:grid;grid-template-columns:minmax(380px,1.05fr) minmax(420px,1fr);min-height:100vh}
+.ent-marca{position:relative;overflow:hidden;color:#fff;padding:36px 48px;display:flex;flex-direction:column;gap:28px;
+  background:radial-gradient(520px 320px at 90% 8%,#ffffff1f,transparent 70%),radial-gradient(420px 260px at 0% 100%,#ffffff18,transparent 70%),linear-gradient(155deg,var(--vx),var(--v))}
+.ent-marca .logo-t b{color:#fff}.ent-marca .logo-t small{color:#8ad3a8}
+.ent-voltar{align-self:flex-start;font-size:14px;font-weight:700;color:#d6ecdc;border-radius:99px;padding:6px 14px;border:1px solid #ffffff44}.ent-voltar:hover{background:#ffffff1f;color:#fff}
+.ent-txt{max-width:460px;margin-top:8px}.ent-txt h1{font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.02em}
+.ent-txt p{margin:14px 0 18px;font-size:17px;color:#d6ecdc}
+.ent-lista{padding:0;display:grid;gap:10px}.ent-lista li{list-style:none;display:flex;align-items:center;gap:10px;font-weight:700}
+.ent-lista li::before{content:"✓";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#ffffff26;font-size:13px}
+.ent-foto{margin-top:auto;align-self:flex-end;width:min(440px,92%);aspect-ratio:4/3;display:grid;place-items:center;border-radius:50% 50% 24px 24px/60% 60% 24px 24px;
+  background:radial-gradient(ellipse at 50% 45%,#fbfcfa 0%,#e4ece3 80%);box-shadow:0 24px 60px #06200f55}
+.ent-foto img{width:84%;max-height:88%;object-fit:contain;mix-blend-mode:multiply}
+.ent-lado{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:36px 24px;gap:18px}
+.ent-card{width:100%;max-width:440px;background:#fff;border:1px solid var(--ln);border-radius:24px;padding:30px;box-shadow:var(--sh);display:grid;gap:16px}
+.ent-card h2{font-size:26px;letter-spacing:-.01em;color:var(--vx);line-height:1.2}.ent-sub{color:var(--mu);margin:-4px 0 4px;font-size:15px}
+.ent-msg{background:var(--vl);color:var(--vx);border-radius:12px;padding:10px 14px;font-weight:700;font-size:14px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--bg);border-radius:14px;padding:4px;gap:4px}
+.seg button{border:0;background:none;border-radius:11px;padding:10px;font-weight:800;color:var(--mu);transition:.15s}.seg button[aria-selected=true]{background:#fff;color:var(--v);box-shadow:0 2px 8px #0f3d2418}
+.aviso-demo{background:#fff8e6;border:1px solid #f3dca0;border-radius:12px;padding:10px 12px;font-size:13px}
+form{display:grid;gap:14px}
+.campo{display:grid;gap:5px}.campo label{font-weight:800;font-size:14px}
+.campo input{width:100%;border:2px solid var(--ln);border-radius:12px;padding:13px 14px;font-size:16px;background:#fff;transition:.15s}
+.campo input:focus{border-color:var(--v);outline:0;box-shadow:0 0 0 4px #15803d22}.campo input[aria-invalid=true]{border-color:var(--er)}
+.senha{position:relative}.senha input{padding-right:84px}
+.olho{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:var(--vl);color:var(--vd);font-weight:800;font-size:12px;border-radius:8px;padding:6px 10px}
+.err{color:var(--er);font-size:13px;font-weight:700;min-height:0}.err:empty{display:none}.err.geral{background:#fdecea;border-radius:10px;padding:9px 12px}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.link{background:none;border:0;color:var(--v);font-weight:800;text-decoration:underline;padding:0;justify-self:start;font-size:14px}.link:hover{color:var(--vd)}
+.troca{text-align:center;color:var(--mu);font-size:14px}.troca .link{display:inline}
+.ent-rodape{font-size:12.5px;color:var(--mu);text-align:center}.ent-rodape a{color:var(--v);font-weight:800}
+@media(max-width:860px){
+  .ent{grid-template-columns:1fr}.ent-marca{padding:20px 20px 24px;gap:14px}.ent-txt h1{font-size:26px}.ent-txt p{font-size:15px;margin:8px 0 10px}
+  .ent-lista{grid-template-columns:1fr 1fr}.ent-foto{display:none}.ent-lado{padding:20px 14px 36px}.ent-card{padding:22px;border-radius:20px}.duas{grid-template-columns:1fr}
+}

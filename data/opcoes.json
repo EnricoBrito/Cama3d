@@ -1,0 +1,386 @@
+{
+ "padrao": {
+  "tamanho": "casal",
+  "tipo": "conjunto",
+  "cor": "cinza",
+  "estrutura": "padrao",
+  "colchao": "d28",
+  "interior": "tnt",
+  "auxiliar": "nao"
+ },
+ "alturas": {
+  "colchao": {
+   "d28": 18,
+   "d33": 22
+  }
+ },
+ "cores": [
+  {
+   "id": "preto",
+   "nome": "Suede Preto",
+   "hex": "#222222"
+  },
+  {
+   "id": "marrom",
+   "nome": "Suede Marrom",
+   "hex": "#5f4636"
+  },
+  {
+   "id": "cinza",
+   "nome": "Suede Cinza",
+   "hex": "#8d8b86"
+  },
+  {
+   "id": "bege",
+   "nome": "Suede Bege",
+   "hex": "#cdb99b"
+  },
+  {
+   "id": "branco",
+   "nome": "Sintético Branco",
+   "hex": "#f0f0ec"
+  }
+ ],
+ "estruturas": [
+  {
+   "id": "padrao",
+   "nome": "Padrão",
+   "descricao": "Estrutura de madeira tradicional"
+  },
+  {
+   "id": "blindada",
+   "nome": "Blindada",
+   "descricao": "Chapa de eucalipto revestindo o box inteiro · suporta até 150 kg"
+  }
+ ],
+ "interiores": [
+  {
+   "id": "tnt",
+   "nome": "TNT",
+   "descricao": "Forro interno em TNT, simples e resistente"
+  },
+  {
+   "id": "suede",
+   "nome": "Suede",
+   "descricao": "Forro interno em suede, acabamento nobre igual ao de fora"
+  }
+ ],
+ "auxiliares": [
+  {
+   "id": "nao",
+   "nome": "Sem cama auxiliar",
+   "descricao": "Cama conjugada simples"
+  },
+  {
+   "id": "sim",
+   "nome": "Com cama auxiliar",
+   "descricao": "Cama extra embutida (bicama) para receber visitas"
+  }
+ ],
+ "colchoes": [
+  {
+   "id": "d28",
+   "nome": "Colchão D28",
+   "descricao": "Mais macio · até 70 kg por pessoa",
+   "faixaPeso": "até 70 kg por pessoa",
+   "cor3d": {
+    "lado": "#ebe4d3",
+    "topo": "#f3eee2",
+    "linha": "#d2c8b2"
+   }
+  },
+  {
+   "id": "d33",
+   "nome": "Colchão D33",
+   "descricao": "Mais firme · 71 a 100 kg por pessoa",
+   "faixaPeso": "71 a 100 kg por pessoa",
+   "cor3d": {
+    "lado": "#d2cbbb",
+    "topo": "#e6e1d4",
+    "linha": "#b4ac98"
+   }
+  }
+ ],
+ "faixasPeso": [
+  {
+   "rotulo": "Até 70 kg",
+   "colchao": "d28"
+  },
+  {
+   "rotulo": "71 a 100 kg",
+   "colchao": "d33"
+  },
+  {
+   "rotulo": "Mais de 100 kg",
+   "colchao": "d33",
+   "aviso": "Acima de 100 kg o D33 pode ficar no limite. Fale com a gente sobre densidades maiores (sob consulta)."
+  }
+ ],
+ "tipos": [
+  {
+   "id": "base",
+   "nome": "Base box",
+   "prefixo": "Base Box",
+   "descricao": "Somente a base, sem colchão",
+   "tamanhos": [
+    "solteiro",
+    "solteirao",
+    "viuva",
+    "casal",
+    "queen",
+    "king"
+   ],
+   "passos": [
+    "cor",
+    "estrutura"
+   ],
+   "base": true,
+   "bau": false,
+   "colchao": false,
+   "conjugada": false,
+   "estruturas": true,
+   "montavel": true,
+   "alturaPes": 12,
+   "alturaCorpo": 28
+  },
+  {
+   "id": "base-bau",
+   "nome": "Cama box baú",
+   "prefixo": "Cama Box Baú",
+   "descricao": "Base com compartimento baú, sem colchão",
+   "tamanhos": [
+    "solteiro",
+    "solteirao",
+    "viuva",
+    "casal",
+    "queen",
+    "king"
+   ],
+   "passos": [
+    "cor",
+    "interior",
+    "estrutura"
+   ],
+   "base": true,
+   "bau": true,
+   "colchao": false,
+   "conjugada": false,
+   "estruturas": true,
+   "montavel": true,
+   "alturaPes": 6,
+   "alturaCorpo": 35
+  },
+  {
+   "id": "conjunto",
+   "nome": "Conjunto box",
+   "prefixo": "Conjunto Box",
+   "descricao": "Base + colchão",
+   "tamanhos": [
+    "solteiro",
+    "viuva",
+    "casal",
+    "queen",
+    "king"
+   ],
+   "passos": [
+    "cor",
+    "estrutura",
+    "colchao"
+   ],
+   "base": true,
+   "bau": false,
+   "colchao": true,
+   "conjugada": false,
+   "estruturas": true,
+   "montavel": true,
+   "alturaPes": 12,
+   "alturaCorpo": 28
+  },
+  {
+   "id": "conjunto-bau",
+   "nome": "Conjunto box baú",
+   "prefixo": "Conjunto Box Baú",
+   "descricao": "Base com baú + colchão",
+   "tamanhos": [
+    "solteiro",
+    "viuva",
+    "casal",
+    "queen",
+    "king"
+   ],
+   "passos": [
+    "cor",
+    "interior",
+    "estrutura",
+    "colchao"
+   ],
+   "base": true,
+   "bau": true,
+   "colchao": true,
+   "conjugada": false,
+   "estruturas": true,
+   "montavel": true,
+   "alturaPes": 6,
+   "alturaCorpo": 35
+  },
+  {
+   "id": "colchao",
+   "nome": "Colchão",
+   "prefixo": "Colchão",
+   "descricao": "Somente o colchão",
+   "tamanhos": [
+    "solteiro",
+    "casal",
+    "queen",
+    "king"
+   ],
+   "passos": [
+    "colchao"
+   ],
+   "base": false,
+   "bau": false,
+   "colchao": true,
+   "conjugada": false,
+   "estruturas": false,
+   "montavel": true
+  },
+  {
+   "id": "conjugada",
+   "nome": "Cama conjugada",
+   "prefixo": "Cama Box Conjugada",
+   "descricao": "Colchão e base unidos em uma peça só",
+   "tamanhos": [
+    "solteiro",
+    "casal"
+   ],
+   "passos": [
+    "cor",
+    "colchao",
+    "auxiliar"
+   ],
+   "base": true,
+   "bau": false,
+   "colchao": true,
+   "conjugada": true,
+   "estruturas": false,
+   "montavel": true,
+   "alturaPes": 6,
+   "alturaPesAux": 12,
+   "alturaCorpo": 20,
+   "auxiliarTamanhos": [
+    "solteiro"
+   ]
+  },
+  {
+   "id": "espelho",
+   "nome": "Espelho",
+   "prefixo": "Espelho",
+   "descricao": "Espelho com moldura",
+   "tamanhos": [],
+   "passos": [],
+   "base": false,
+   "bau": false,
+   "colchao": false,
+   "conjugada": false,
+   "estruturas": false,
+   "montavel": false
+  }
+ ],
+ "passos": {
+  "tamanho": {
+   "titulo": "Tamanho",
+   "pergunta": "Qual o tamanho da cama?",
+   "ajuda": "Escolha primeiro o tamanho. Depois mostramos só os modelos compatíveis."
+  },
+  "tipo": {
+   "titulo": "Modelo",
+   "pergunta": "Qual modelo você procura?",
+   "ajuda": "Só aparece o que existe no tamanho escolhido."
+  },
+  "cor": {
+   "titulo": "Revestimento",
+   "pergunta": "Qual cor combina com seu quarto?",
+   "ajuda": "Veja a mudança ao lado."
+  },
+  "interior": {
+   "titulo": "Interior do baú",
+   "pergunta": "Como será o forro por dentro do baú?",
+   "ajuda": "Abra o baú em 3D para ver o forro escolhido."
+  },
+  "estrutura": {
+   "titulo": "Estrutura",
+   "pergunta": "Quer a estrutura blindada?",
+   "ajuda": "Mais proteção e durabilidade para o box."
+  },
+  "colchao": {
+   "titulo": "Colchão",
+   "pergunta": "Qual colchão serve para o seu peso?",
+   "ajuda": "Informe o peso e indicamos a densidade."
+  },
+  "auxiliar": {
+   "titulo": "Auxiliar",
+   "pergunta": "Quer cama auxiliar embutida?",
+   "ajuda": "Fica guardada embaixo e puxa para receber visitas."
+  }
+ },
+ "dicas": {
+  "tamanho-inteirica": {
+   "titulo": "Bom saber",
+   "itens": [
+    "Esta cama é inteiriça: vem em uma peça só",
+    "Confira se passa por portas, escadas e elevadores"
+   ]
+  },
+  "tamanho-bipartida": {
+   "titulo": "Bom saber",
+   "itens": [
+    "Queen e King são bipartidas: duas bases que se encaixam",
+    "Passam com mais facilidade por portas, escadas e elevadores",
+    "No baú, a tampa é uma peça inteira"
+   ]
+  },
+  "bau": {
+   "titulo": "Como funciona o baú",
+   "itens": [
+    "Toque na cama em 3D para abrir e fechar",
+    "Abertura com pistão a gás e 2 puxadores",
+    "Arco atrás para o colchão não escorregar"
+   ]
+  },
+  "conjugada": {
+   "titulo": "Cama conjugada",
+   "itens": [
+    "Colchão e base vêm unidos, em uma peça só",
+    "Em solteiro, pode ter cama auxiliar embutida"
+   ]
+  },
+  "interior": {
+   "titulo": "Forro interno",
+   "itens": [
+    "TNT: forro simples e resistente",
+    "Suede: mesmo acabamento de fora, mais nobre"
+   ],
+   "nota": "Toque na cama em 3D para abrir o baú e ver o forro."
+  },
+  "estrutura": {
+   "titulo": "O que é a blindagem?",
+   "itens": [
+    "Chapa de madeira de eucalipto (4 mm) revestindo o box por inteiro",
+    "Protege a estrutura e o tecido contra deterioração",
+    "Suporta até 150 kg",
+    "Tratamento antiácaro e antialérgico"
+   ]
+  },
+  "auxiliar": {
+   "titulo": "Cama auxiliar",
+   "itens": [
+    "Disponível no tamanho solteiro",
+    "Toque na cama em 3D para puxar a auxiliar"
+   ]
+  },
+  "colchao": {
+   "titulo": "Seu peso (por pessoa)",
+   "nota": "Pessoas mais altas costumam preferir o D33. Em camas de casal, vale o peso de cada pessoa."
+  }
+ }
+}

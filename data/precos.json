@@ -1,0 +1,28 @@
+{
+ "observacao": "VALORES ESTIMADOS. Âncoras: conjunto casal D28 = R$ 519 (referência do dono) e cama box baú casal avulsa = R$ 490 (preço real do banner do site atual). Altere referencia.valor para escalar tudo, ou cada proporção. Itens em precosFixos têm valor real e ignoram a fórmula. Sempre confira a margem de lucro.",
+ "referencia": {
+  "descricao": "Conjunto box casal completo (base + colchão D28)",
+  "tipo": "conjunto",
+  "tamanho": "casal",
+  "valor": 519
+ },
+ "proporcoes": {
+  "base": 0.54,
+  "adicionalBau": 0.405,
+  "colchaoD28": 0.46,
+  "colchaoD33Extra": 0.214,
+  "adicionalBlindada": 0.1734,
+  "adicionalInteriorSuede": 0.0578,
+  "conjugadaD28": 0.85,
+  "adicionalAuxiliar": 0.3
+ },
+ "arredondar": "inteiro",
+ "precosFixos": {
+  "espelho": {
+   "rotulo": "Espelho com moldura",
+   "valor": 249.99,
+   "precoDe": 349.99,
+   "origem": "preço real do site atual"
+  }
+ }
+}

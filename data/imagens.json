@@ -1,0 +1,40 @@
+{
+ "observacao": "FOTOS REAIS por URL (CDN da própria loja, tamanho 800x800). Para trocar uma foto, edite a URL aqui. Use '@chave' para reaproveitar outra. 'galerias' lista fotos extras que aparecem na aba Fotos do produto. As chaves 'render-*' são as renderizações (desenho) antigas: ficam guardadas, mas NÃO são usadas.",
+ "base": "https://cdn.awsli.com.br/800x800/1906/1906103/produto/",
+ "padrao": "bau-cinza",
+ "regras": {
+  "conjunto": "bau-{cor}",
+  "conjunto-bau": "bau-{cor}",
+  "base-bau": "bau-{cor}",
+  "base": "bau-{cor}",
+  "conjugada": "bau-{cor}",
+  "colchao": "colchao",
+  "espelho": "espelho"
+ },
+ "arquivos": {
+  "bau-cinza": "257233830/whatsapp-image-2024-02-21-at-14-52-17-2jpc7vpjm5.jpeg",
+  "bau-bege": "257231899/whatsapp-image-2024-02-21-at-14-52-17--1--4ko338ruek.jpeg",
+  "bau-marrom": "257226223/whatsapp-image-2024-02-21-at-14-52-16--2--j87bc5wlv3.jpeg",
+  "bau-preto": "257225499/whatsapp-image-2024-02-21-at-14-52-16--1--fej2rssgjo.jpeg",
+  "bau-branco": "@bau-sint-bege",
+  "bau-sint-preto": "257224987/whatsapp-image-2024-02-21-at-14-52-17--2--zldejvjygp.jpeg",
+  "bau-sint-cinza": "257223364/whatsapp-image-2024-02-21-at-14-52-16-iofwzbj697.jpeg",
+  "bau-sint-marrom": "257211754/whatsapp-image-2024-02-21-at-14-52-17--3--jykt7yc6js.jpeg",
+  "bau-sint-bege": "257210706/whatsapp-image-2024-02-21-at-14-52-01--1--x3byb8czbi.jpeg",
+  "colchao": "166137303/841a92f3-d5e0-48bf-8f8a-ec5033db783d-5ad6sij3xv.jpg",
+  "espelho": "273463130/page-0059-espelhosb-copy-bv5zksi3p9.png",
+  "render-conjunto-preto": "264651852/cama-box-casal-suede-preto---colch-o-1-u6zrads49r.png",
+  "render-conjunto-marrom": "264651075/cama-box-casal-suede-marrom---colch-o-1-a551y0529s.png",
+  "render-conjunto-cinza": "264649773/cama-box-casal-suede-cinza---colch-o-1-5btvfpxwhs.png",
+  "render-conjunto-bege": "264632781/cama-box-casal-suede-bege---colch-o-1-b42pbken7e.png"
+ },
+ "galerias": {
+  "bau-cinza": [
+   "257233830/whatsapp-image-2024-02-21-at-14-52-17-2jpc7vpjm5.jpeg",
+   "257233830/608e6e0e-d4e4-46a4-9824-02ac2b1617f5-80xaoth7d0.jpg",
+   "257233830/cama-box-ba--blindado-casal-extremo-refor-ado-xerife-m-veis-suede-cinza-41x138x1-3az42l5c5k.jpg",
+   "257233830/cama-box-ba--blindado-casal-extremo-refor-ado-xerife-m-veis-suede-cinza-41x138x1-2ewd5vxdol.jpg",
+   "257233830/245941430_871712087052030_1153467958801187582_n-yxbr676r92.jpg"
+  ]
+ }
+}

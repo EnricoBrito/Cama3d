@@ -1,0 +1,119 @@
+{
+ "banners": [
+  {
+   "titulo": "Conjuntos box",
+   "subtitulo": "Cama box + colchão direto da fábrica, com entrega grátis",
+   "imagem": "bau-cinza",
+   "aPartirDeCategoria": "conjuntos",
+   "botao": "Ver conjuntos",
+   "link": "#/c/conjuntos"
+  },
+  {
+   "titulo": "Cama box baú",
+   "subtitulo": "Guarde tudo no baú e abra com um toque",
+   "imagem": "bau-bege",
+   "aPartirDeCategoria": "cama-box-bau",
+   "botao": "Ver camas baú",
+   "link": "#/c/cama-box-bau"
+  },
+  {
+   "titulo": "Colchões D28 e D33",
+   "subtitulo": "Escolha a densidade ideal para o seu peso",
+   "imagem": "colchao",
+   "aPartirDeCategoria": "colchoes",
+   "botao": "Ver colchões",
+   "link": "#/c/colchoes"
+  }
+ ],
+ "faixas": [
+  {
+   "titulo": "Entrega grátis",
+   "texto": "Receba sua cama sem pagar frete",
+   "imagem": "bau-bege",
+   "link": "#/c/conjuntos"
+  },
+  {
+   "titulo": "Monte sua cama",
+   "texto": "Escolha o tamanho e veja em 3D",
+   "imagem": "bau-marrom",
+   "link": "#/monte"
+  },
+  {
+   "titulo": "Promoções",
+   "texto": "Ofertas ativas na loja",
+   "imagem": "espelho",
+   "link": "#/c/promocoes"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "mais-vendidos",
+   "titulo": "Mais vendidos",
+   "filtro": {
+    "tag": "mais-vendido"
+   },
+   "limite": 4
+  },
+  {
+   "id": "promocoes",
+   "titulo": "Promoções",
+   "filtro": {
+    "promocao": true
+   },
+   "limite": 4
+  },
+  {
+   "id": "lancamentos",
+   "titulo": "Lançamentos",
+   "filtro": {
+    "tag": "lancamento"
+   },
+   "limite": 4
+  },
+  {
+   "id": "colchoes",
+   "titulo": "Colchões",
+   "filtro": {
+    "categoria": "colchoes"
+   },
+   "limite": 4
+  },
+  {
+   "id": "conjuntos",
+   "titulo": "Conjuntos box",
+   "filtro": {
+    "categoria": "conjuntos"
+   },
+   "limite": 4
+  },
+  {
+   "id": "cama-box-bau",
+   "titulo": "Cama box baú",
+   "filtro": {
+    "categoria": "cama-box-bau"
+   },
+   "limite": 4
+  },
+  {
+   "id": "mais-categorias",
+   "titulo": "Mais categorias",
+   "estilo": "categorias",
+   "categorias": [
+    "bases",
+    "conjugadas",
+    "espelhos"
+   ]
+  }
+ ],
+ "tamanhosTitulo": "Escolha pelo tamanho",
+ "abertura": {
+  "selo": "Novo · 3D realista + realidade aumentada",
+  "titulo": "Sua cama nova, {{no seu quarto}} antes de comprar.",
+  "subtitulo": "Gire em 3D, abra o baú por dentro e coloque a cama no chão do seu quarto com a câmera do celular. Direto da fábrica, com entrega grátis.",
+  "botaoMontar": "Montar minha cama",
+  "botaoAR": "Ver no meu ambiente (AR)",
+  "produtoDestaque": "conj-casal-cinza-d28",
+  "categoriaPreco": "conjuntos",
+  "rolar": "Ver ofertas"
+ }
+}
